@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="moviecriticapp2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/MovieCriticApp/src/moviecriticapp.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
